@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Toko Tas Wanita</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Toko Tas Wanita Cantik</h1>
+        <p>Tempat terbaik untuk tas wanita trendy dan berkualitas</p>
+    </header>
+
+    <section class="biodata">
+        <h2>Biodata Pemilik</h2>
+        <p><strong>Nama:</strong> pitri amelia</p>
+        <p><strong>Alamat:</strong> Jakarta Selatan</p>
+        <p><strong>Kontak:</strong> 0812-3456-7890</p>
+    </section>
+
+    <section class="produk">
+        <h2>Produk Tas Wanita</h2>
+
+        <div class="produk-item">
+            <img src="images.jpg" />
+            <h3>Tas Elegan pink-pink</h3>
+            <p class="harga">Rp 99.000</p>
+            <p class="deskripsi">Tas kulit sintetis warna pink, cocok untuk acara formal dan sehari-hari.</p>
+            <button onclick="beliProduk('Tas Elegan Hitam', 99000)">Beli Sekarang</button>
+        </div>
+
+        <div class="produk-item">
+            <img src="renseltas.jpg" alt="Tas Casual" />
+            <h3>Tas ransel pink</h3>
+            <p class="harga">Rp 100.000</p>
+            <p class="deskripsi">Tas ransel warna pink dengan desain simpel dan ringan untuk tas sekolah.</p>
+            <button onclick="beliProduk('Tas Casual Merah', 100000)">Beli Sekarang</button>
+        </div>
+
+        <div class="produk-item">
+            <img src="tas rajut pitri.jpg" alt="Tas Backpack" />
+            <h3>Tas rajut import</h3>
+            <p class="harga">Rp 80.000</p>
+            <p class="deskripsi">Tas rajut cocok untuk pergi kepantai,kesekolah,kekampus,.</p>
+            <button onclick="beliProduk('Tas Backpack Trendy', 80000)">Beli Sekarang</button>
+        </div>
+    </section>
+
+    <section class="form-pembelian" id="form-pembelian" style="display:none;">
+        <h2>Form Pemesanan</h2>
+        <form id="orderForm">
+            <label for="namaPembeli">Nama Pembeli:</label><br />
+            <input type="text" id="namaPembeli" name="namaPembeli" required /><br />
+
+            <label for="alamatPembeli">Alamat Pengiriman:</label><br />
+            <textarea id="alamatPembeli" name="alamatPembeli" rows="3" required></textarea><br />
+
+            <label for="produkPesanan">Produk:</label><br />
+            <input type="text" id="produkPesanan" name="produkPesanan" readonly /><br />
+
+            <label for="hargaProduk">Harga:</label><br />
+            <input type="text" id="hargaProduk" name="hargaProduk" readonly /><br />
+
+            <button type="submit">Kirim Pesanan</button>
+            <button type="button" onclick="batal()">Batal</button>
+        </form>
+        <div id="pesanSukses" style="color:green; display:none; margin-top:10px;">
+            Terima kasih, pesanan Anda telah kami terima!
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Toko Tas Wanita Cantik</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
